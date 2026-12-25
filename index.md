@@ -119,6 +119,21 @@ layout: toc
 - リンク：
     - [ysdzm/nitech-daigakuin-rishu-checker: 名古屋工業大学の大学院履修登録をチェックするWebアプリ](https://github.com/ysdzm/nitech-daigakuin-rishu-checker)
 
+### Iwaken Lab. 5th Anniversary（2026）
+- 概要：
+    - Iwaken Lab.の5周年記念イベントの特設サイト。セッションや体験展示の内容、当日のタイムテーブルを掲載。Astro製。
+- リンク：
+    - <https://5th-anniversary.iwakenlab.jp/>
+- 画像：
+    - <div class="pswp-gallery" id="iwaken-5th">
+        <a href="images/iwaken-5th-top.jpg">
+            <img src="images/iwaken-5th-top.jpg" alt="Iwaken Lab. 5周年記念サイトのトップ画面" class="thumb">
+        </a>
+        <a href="images/iwaken-5th-exhibition.jpg">
+            <img src="images/iwaken-5th-exhibition.jpg" alt="交流会のパフォーマンスと体験展示の一覧" class="thumb">
+        </a>
+        </div>
+
 ## 🧩 その他
 
 ### OculusQuestハンドトラッキング（2021）
@@ -190,6 +205,25 @@ layout: toc
         </a>
         </div>
 
+### Iwakenlab 3D Records（2026）
+- 概要：
+    - 雲の上に浮かぶ島々を歩きながら、写真や年表でIwaken Lab.の5年間を振り返る3D美術館。デザインと体験設計を担当。Three.jsとBunで開発。
+- 画像：
+    - <div class="pswp-gallery" id="iwaken-3d-records">
+        <a href="images/records-exhibition.png">
+            <img src="images/records-exhibition.png" alt="Iwaken Lab.の看板と3Dマップを映した展示ブース" class="thumb" style="object-position: 30% center">
+        </a>
+        <a href="images/records-map.png">
+            <img src="images/records-map.png" alt="中央の島と2021年から2026年までの島を見渡す全体マップ" class="thumb">
+        </a>
+        <a href="images/records-bridge.png">
+            <img src="images/records-bridge.png" alt="中央の島へ続く橋から見た展示空間" class="thumb">
+        </a>
+        <a href="images/records-engine.png">
+            <img src="images/records-engine.png" alt="中央の島の地下にあるラボの機関室" class="thumb">
+        </a>
+        </div>
+
 ## 🔬 研究
 
 ### identicon-model（2023）
@@ -218,7 +252,7 @@ layout: toc
 
 ### 人流可視化システム（2024）
 - 概要：
-    - 人流を凝集して可視化するシステムを実装したもの。Unity。
+    - UnityのCompute Shaderを用いて、人流を凝集して可視化するシステムを実装。
 - リンク：
     - [wiss.org/WISS2024Proceedings/data/demo//3-A04.pdf](https://www.wiss.org/WISS2024Proceedings/data/demo//3-A04.pdf)
 - 画像：
@@ -321,11 +355,11 @@ a[href^="https://ivrc.net/"]::before {
 <link rel="stylesheet" href="https://unpkg.com/photoswipe@5.4.2/dist/photoswipe.css">
 
 <style>
-  #gallery a {
+  .pswp-gallery a {
     display: inline-block;
     margin: 6px;
   }
-  #gallery img.thumb {
+  .pswp-gallery img.thumb {
     width: 200px;
     height: 200px;
     object-fit: cover;
@@ -338,7 +372,7 @@ a[href^="https://ivrc.net/"]::before {
   import PhotoSwipeLightbox from 'https://unpkg.com/photoswipe@5.4.2/dist/photoswipe-lightbox.esm.min.js';
 
   const lightbox = new PhotoSwipeLightbox({
-    gallery: '#gallery',
+    gallery: '.pswp-gallery',
     children: 'a',
     pswpModule: () => import('https://unpkg.com/photoswipe@5.4.2/dist/photoswipe.esm.min.js'),
   });
